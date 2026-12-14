@@ -19,7 +19,7 @@ A lightweight, synthesizable SystemVerilog valid/ready pipeline register slice (
 
 The top-level `skid_buffer` cascades the **backward stage (`bwd_pipe`)** ahead of the **forward stage (`fwd_pipe`)** over an internal `mid_*` valid/ready interface:
 
-![skid_buffer Microarchitecture](docs/skid_buffer_uarch.png)
+![skid_buffer Microarchitecture](https://github.com/jomonkjoy/skid_buffer/blob/main/doc/skid_buffer_uarch.png)
 
 ### Stage Logic Equations (`BWD_REG = 1`, `FWD_REG = 1`)
 
